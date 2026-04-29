@@ -51,4 +51,8 @@ public class ReporteService {
 public void mostrarCantidadVentas2(int cantidad) {
     Console.info("Cantidad de ventas registradas: " + cantidad);
 }
+
+public void imprimirTituloReporte() {
+    System.out.println("=== REPORTE GENERAL DE VENTAS ===");
+}
 }
